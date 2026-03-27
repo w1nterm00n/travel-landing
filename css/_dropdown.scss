@@ -1,0 +1,67 @@
+@media (max-width: 1100px) {
+    .section07{
+        .logo_column{
+            padding-right: 0 !important;
+            justify-content: flex-start !important;
+        }
+    }
+}
+
+@media (max-width: 800px) {
+    .section07{
+        flex-direction: column;
+        gap: 0 !important;
+        .column{
+                position: relative;
+                width: 200px;
+                height: fit-content !important;
+                flex: 1 80px !important; 
+            }
+            
+            .dropdown_toggle {
+                cursor: pointer;
+                .toggle-img{
+                    display: inline-block !important;
+                }
+            }
+            
+            .dropdown_menu {
+                display: none !important; /* Скрываем меню по умолчанию */
+                position: absolute !important;
+                top: 50% !important; /* Смещаем под заголовок */
+                left: 0 !important;
+                background-color: white;
+                border: 1px solid #ccc;
+                box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+                z-index: 1000;
+                width: 100%;
+            }
+            
+            .dropdown_menu a {
+                display: block;
+                padding: 10px;
+                text-decoration: none !important;
+                color: black;
+            }
+            
+            .dropdown_menu a:hover {
+                background-color: #f0f0f0;
+            }
+            
+            /* Отображение меню при наведении */
+            .column:hover .dropdown_menu {
+                display: block !important;
+            }
+    }
+}
+
+@media (max-width: 400px) {
+    .section07{
+        margin-top: 100px !important;
+        .column{
+            h5{
+                font-size: 15px !important;
+            }
+        }
+    }
+}

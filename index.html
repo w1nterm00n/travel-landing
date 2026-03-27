@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travel page</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!--HEADER-->
+  <header>
+    <div class="header_wrapper">
+      <div class="logo">
+          <a href="#!"><img src="img/logo.svg" alt="logo"></a>
+      </div>
+
+      <div class="burger_menu">
+        <a href="javascript:void(0);" class="icon" onclick="showBurger()">
+          <img src="img/burger-menu.svg" alt="burger menu">
+        </a>
+      </div>
+
+      <div class="navigation" id="navLinks">
+          <a href="#!" class="nav_link">Home</a>
+          <a href="#!" class="nav_link">Destinations</a>
+          <a href="#!" class="nav_link">About</a>
+          <a href="#!" class="nav_link">Partner</a>
+          <button class="white_button"><a href="#!">Login</a></button>
+          <button class="orange_button"><a href="#!">Register</a></button>
+      </div>
+    </div>
+  </header>
+
+    <div class="hero_section">
+        <div class="explore_and_travel_side">
+          <h2>Explore and Travel</h2>
+          <img class="plus1" src="img/decorative/plus.svg" alt="">
+              <div class="holiday_finder">
+                <h4>Holiday finder</h4>
+                <img class="circ1" src="img/decorative/green_circle.svg" alt="">
+              </div>
+          <form action="#!">
+            <select name="location" id="location">
+              <option class="grid_option" value="Europe"><p>Europe</p></option>
+              <option class="grid_option" value="America"><p>America</p></option>
+              <option class="grid_option" value="Asia"><p>Asia</p></option>
+              <option class="grid_option" value="Africa"><p>Africa</p></option>
+              <option class="grid_option" value="Antarctica"><p>Antarctica</p></option>
+            </select>
+
+            <select name="activity" id="activity">
+              <option value="hiking">Hiking</option>
+              <option value="safari">Safari tours</option>
+              <option value="sightseeing">Cultural sightseeing</option>
+              <option value="Rock-climbing">Rock climbing</option>
+              <option value="Kayaking">Kayaking</option>
+            </select>
+
+            <select name="year" id="year">
+              <option value="2024">2024</option>
+              <option value="2025">2025</option>
+            </select>
+
+            <select name="month" id="month">
+              <option value="november">november</option>
+              <option value="december">december</option>
+              <option value="january">january</option>
+              <option value="february">february</option>
+            </select>
+          </form>
+          <button><a href="#!">Explore</a></button>
+        </div>
+
+
+
+        <div class="img_side_wrapper">
+          <img class="mainImg" src="img/header_pic.svg" alt="">
+          <img class="circ1" src="img/decorative/green_circle.svg" alt="">
+        </div>
+
+    </div>
+
+
+
+
+  <!--SECTION 02-->
+  <section class="section02">
+    <div class="section02_image_side">
+      <img class="mainImg" src="img/section02_pic.svg" alt="/">
+      <img src="img/decorative/plus.svg" alt="" class="plus">
+    </div>
+    <div class="section02_content_side">
+      <h3>A new way to explore the world </h3>
+      <p>For decades travellers have reached for Lonely Planet books when looking to plan and execute their perfect 
+        trip, but now, they can also let Lonely Planet Experiences lead the way</p>
+        <img src="img/decorative/green_circle.svg" alt="" class="circle">
+      <button><a href="#!">Learn more</a></button>
+    </div>
+  </section>
+
+
+
+
+  <!--SECTION 03-->
+  <section class="section03">
+      <div class="text_and_view_all">
+        <h4>Featured destinations</h4>
+        <a href="#!">View all</a>
+        <img src="img/decorative/green_circle.svg" alt="" class="circle"> 
+      </div>
+
+      <div class="places_images">
+        <!-- <button class="orange-btn" id="prevBtn3"><img src="img/left-arrow-orange.svg" alt="orange arrow"></button> -->
+        
+        <div class="carousel-container" id="container3">
+          <div class="place_item item1">
+            <img class="place_img" src="img/place1.png" alt="">
+            <div class="text_block">
+              <h5>Skadar</h5>
+              <p>Montenegro</p>
+            </div>
+            <img src="img/decorative/plus.svg" alt="" class="plus">  
+          </div>
+
+          <div class="place_item item2">
+            <img class="place_img" src="img/place2.png" alt="">
+            <div class="text_block">
+              <h5>Vevey</h5>
+              <p>Switzerland</p>
+            </div>
+            <img src="img/decorative/green_circle.svg" alt="" class="circle">
+          </div>
+
+          <div class="place_item item3">
+            <img class="place_img" src="img/place3.png" alt="">
+            <div class="text_block">
+              <h5>Fanjingshan</h5>
+              <p>China</p>
+            </div>
+          </div>
+
+          <div class="place_item item4">
+            <img class="place_img" src="img/place4.png" alt="">
+            <div class="text_block">
+              <h5>Raja Ampat</h5>
+              <p>Indonesia</p>
+            </div>
+          </div>
+        </div>
+        <!-- <button class="orange-btn" id="nextBtn3"><img src="img/right-arrow-orange.svg" alt="orange arrow"></button> -->
+      </div>
+  </section>
+
+
+  <!--SECTION 04-->
+  <section class="section04">
+    <div class="section04_content_side">
+      <img src="img/decorative/green_circle.svg" alt="" class="circle"> 
+      <h3>Guides by Thousand Sunny</h3>
+      <p>Packed with tips and advice from our on-the-ground experts, our city guides app
+         (iOS and Android) is the ultimate resource before and during a trip.</p>
+      <button><a href="#!">Download</a></button>
+      <img src="img/decorative/plus.svg" alt="" class="plus"> 
+    </div>
+
+    <div class="section04_image_side">
+      <img class="mainImg" src="img/section03_pic.svg" alt="/">
+      <img src="img/decorative/plus.svg" alt="" class="plus"> 
+    </div>
+  </section>
+
+
+  <!--SECTION 05-->
+  <section class="section05">
+      <div class="section05_text_side">
+        <img src="img/decorative/green_circle.svg" alt="" class="circle">
+        <h4>Testimonials</h4>
+        <div class="stars_div">
+              <img src="img/star.svg" alt="star">
+              <img src="img/star.svg" alt="star">
+              <img src="img/star.svg" alt="star">
+              <img src="img/star.svg" alt="star">
+              <img src="img/star.svg" alt="star">
+        </div>
+        <p class="quote">Quisque in lacus a urna fermentum euismod.
+           Integer mi nibh, dapibus ac scelerisque eu, 
+          facilisis quis purus. Morbi blandit sit amet turpis nec</p>
+        <p class="name">Edward Newgate</p>
+        <p class="signature">Founder Circle</p>
+      </div>
+
+
+      <div class="section05_image_side">
+        <div class="images">
+          <div class="section05_pic">
+            <img class="mainImg" id="carousel_image" src="img/section05_1.svg" alt="">
+            <div class="arrows_block">
+              <button id="prev_btn">
+                <img src="img/arrow1.svg" alt="" class="grey_arrow" onclick="showPrev()">
+              </button>
+              <button id="next_btn">
+                <img src="img/arrow2.svg" alt="" class="black_arrow" onclick="showNext()">
+              </button>
+            </div>
+          </div>
+          <img src="img/decorative/plus.svg" alt="" class="plus">
+          <img src="img/decorative/green_circle.svg" alt="" class="circle">
+        </div>
+      </div>
+
+  </section>
+
+
+  <!--SECTION 06-->
+  <section class="section06">
+      <div class="trending_stories_view_all">
+        <img src="img/decorative/plus.svg" alt="" class="plus">
+        <h4>Trending stories</h4>
+        <a href="#!">View all</a>
+      </div>
+
+      <div class="section06_pictures_block">
+        <!-- <button class="orange-btn"><img src="img/left-arrow-orange.svg" alt="orange arrow"></button> -->
+
+        <div class="carousel-container">
+          <div class="picture_and_content div1">
+              <img src="img/decorative/green_circle.svg" alt="" class="circle">
+              <div class="image_block_wrapper">
+                  <div class="image_wrapper">
+                    <img src="img/6pic1.png" alt="">
+                  </div>
+                  <div class="bold_text_block">
+                    <p>The many benefits of taking a healing holiday</p>
+                  </div>
+              </div>
+            <p class="light_text">‘Helaing holidays’ are on the rise 
+              tohelp maximise your health and happines...</p>
+            <a href="#!">Read more</a>
+          </div>
+
+        <div class="picture_and_content">
+          <div class="image_block_wrapper">
+            <div class="image_wrapper">
+              <img src="img/6pic2.png" alt="">
+            </div>
+            <div class="bold_text_block">
+              <p>The best Kyoto restaurant
+                to try Japanese food</p>
+            </div>
+          </div>
+          <p class="light_text">From tofu to teahouses, here’s our guide to Kyoto’s best restaurants
+            to visit...</p>
+          <a href="#!">Read more</a>
+        </div>
+
+        <div class="picture_and_content div3">
+          <div class="image_block_wrapper">
+            <div class="image_wrapper">
+              <img src="img/6pic3.png" alt="">
+            </div>
+            <div class="bold_text_block">
+              <p>Skip Chichen Itza and head
+                to this remote Yucatan</p>
+            </div>
+          </div>
+          <p class="light_text">It’s remote and challenging to get,
+          but braving the jungle and exploring
+          these ruins without the...</p>
+          <a href="#!">Read more</a>
+            <img src="img/decorative/green_circle.svg" alt="" class="circle">
+        </div>
+
+
+        <div class="picture_and_content">
+          <div class="image_block_wrapper">
+            <div class="image_wrapper">
+              <img src="img/6pic4.png" alt="">
+            </div>
+            <div class="bold_text_block">
+              <p>Surf’s up at these beginner
+                spots around the world</p>
+            </div>
+        </div>
+          <p class="light_text">If learning to surf has in on your to-
+            do list for a while, the good news
+            is: it’s never too late...</p>
+          <a href="#!">Read more</a>
+        </div>
+
+      </div>
+      <!-- <button class="orange-btn"><img src="img/right-arrow-orange.svg" alt="orange arrow"></button> -->
+  </div>
+
+</div>
+</section>
+
+
+ <!--SECTION 07-->
+  <section class="section07">  
+
+    <div class="logo_column">
+      <a href="#!"><img src="img/logo.svg" alt="" class="logo"></a>
+      <p class="text1">Plan and book your perfect trip with 
+        expert advice, travel tips destination
+        information from us</p>
+      <p class="text2">©2020 Thousand Sunny. All rights reserved</p>
+    </div>
+
+    <div class="destinations_column column">
+        <h5 class="dropdown_toggle">Destinations <img class="toggle-img" src="img/toggle-orange.svg" alt="toggle"> </h5>
+          <div class="links dropdown_menu">
+            <a href="#!">Africa</a>
+            <a href="#!">Antarctica</a>
+            <a href="#!">Asia</a>
+            <a href="#!">Europe</a>
+            <a href="#!">America</a>
+          </div>
+    </div>
+
+    <div class="shop_column column">
+      <h5 class="dropdown_toggle">Shop <img class="toggle-img" src="img/toggle-orange.svg" alt="toggle"> </h5>
+        <div class="links dropdown_menu">
+          <a href="#!">Destination Guides</a>
+          <a href="#!">Pictorial & Gifts</a>
+          <a href="#!">Special Offers</a>
+          <a href="#!">Delivery Times</a>
+          <a href="#!">FAQs</a>
+        </div>
+    </div>
+
+    <div class="interests_column column">
+      <h5 class="dropdown_toggle">Interests <img class="toggle-img" src="img/toggle-orange.svg" alt="toggle"> </h5>
+      <div class="links dropdown_menu">
+          <a href="#!">Adventure Travel</a>
+          <a href="#!">Art And Culture</a>
+          <a href="#!">Wildlife And Nature</a>
+          <a href="#!">Family Holidays</a>
+          <a href="#!">Food And Drink</a>
+      </div>
+    </div>
+  </section>
+
+  <!--FOOTER-->
+  <!--grey line -->
+  <div class="grey_line">
+  </div>
+  <!--logos on footer-->
+<footer>
+  <div class="footer_logos">
+    <div class="logo">
+      <a href="#!"><img src="img/logo1.svg" alt=""></a>
+    </div>
+    <div class="logo">
+      <a href="#!"><img src="img/logo2.svg" alt=""></a>
+    </div>
+    <div class="logo">
+      <a href="#!"><img src="img/logo3.svg" alt=""></a>
+    </div>
+    <div class="logo">
+      <a href="#!"><img src="img/logo4.svg" alt=""></a>
+    </div>
+    <div class="logo">
+      <a href="#!"><img src="img/logo5.svg" alt=""></a>
+    </div>
+  </div>
+</footer>
+
+<script src="index.js" defer></script>
+</body>
+</html>
